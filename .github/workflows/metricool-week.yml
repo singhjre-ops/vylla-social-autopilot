@@ -34,7 +34,7 @@ jobs:
         with:
           python-version: "3.12"
       - if: steps.check.outputs.skip != 'true'
-        run: sudo apt-get install -y ffmpeg >/dev/null
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
       - if: steps.check.outputs.skip != 'true'
         run: pip install -r requirements.txt
       - if: steps.check.outputs.skip != 'true'
