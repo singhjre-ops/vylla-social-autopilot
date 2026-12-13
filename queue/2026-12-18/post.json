@@ -1,0 +1,100 @@
+{
+  "headline": "Getting to know Brookfield.",
+  "headline2": "A quick starter pack.",
+  "big": "",
+  "subhead": "Six places and routes that define day-to-day life here. Swipe.",
+  "slides": [
+    {
+      "title": "Candlewood Lake access",
+      "big": "01",
+      "text": "Town Park sits on the eastern shore with beach access, boat slips, and park facilities open throughout warm months."
+    },
+    {
+      "title": "Still River Greenway",
+      "big": "02",
+      "text": "A paved two-mile multi-use trail linking the Town Center district to the municipal center, open year-round for walking."
+    },
+    {
+      "title": "Brookfield Town Center",
+      "big": "03",
+      "text": "The revitalized commercial core along Federal Road featuring sidewalks, local services, and connection to the trail system."
+    },
+    {
+      "title": "Lake Lillinonah boat launch",
+      "big": "04",
+      "text": "A state-maintained public boat launch on the Housatonic River corridor, popular for boating, paddling, and fishing."
+    },
+    {
+      "title": "Route 7 highway corridor",
+      "big": "05",
+      "text": "The Super 7 expressway routes through town directly to Interstate 84 in Danbury, keeping regional commuting straightforward."
+    },
+    {
+      "title": "Brookfield Town Green",
+      "big": "06",
+      "text": "Historic focal point along Route 25 hosting summer concerts at the bandstand and the annual tree lighting in December."
+    }
+  ],
+  "recap_title": "Brookfield on one slide",
+  "recap": [
+    [
+      "01",
+      "Candlewood Lake town park"
+    ],
+    [
+      "02",
+      "Still River Greenway trail"
+    ],
+    [
+      "03",
+      "Brookfield Town Center corridor"
+    ],
+    [
+      "04",
+      "Lake Lillinonah boat launch"
+    ],
+    [
+      "05",
+      "Route 7 expressway link"
+    ],
+    [
+      "06",
+      "Town Green seasonal events"
+    ]
+  ],
+  "cta_title": "Looking to buy here?",
+  "cta_text": "Comment MOVE and I will send you every home currently listed for sale in Brookfield.",
+  "caption": "Brookfield sits between two major lakes with a paved two-mile trail right through the center.\n\nIf you're looking at Brookfield CT this winter, here's the baseline layout. You have Candlewood Lake on the western boundary and Lake Lillinonah on the eastern side. The Still River Greenway cuts right down the middle, giving you a clean, paved path from the Town Center district to the municipal campus.\n\nRoute 7 runs north-south as an expressway, feeding directly into Danbury and I-84 without stopping at local traffic lights.\n\nComment MOVE and I'll send you every home for sale in Brookfield right now.",
+  "short_caption": "A quick starter pack for Brookfield CT, from Candlewood Lake to Route 7. Comment MOVE and I'll send you all active listings here right now.",
+  "hashtags": [
+    "brookfieldct",
+    "brookfieldctrealestate",
+    "fairfieldcountyct",
+    "greaterdanbury"
+  ],
+  "alt": "Dark background with white text reading Getting to know Brookfield: A quick starter pack.",
+  "cta_keyword": "MOVE",
+  "captions": {
+    "long": "Brookfield sits between two major lakes with a paved two-mile trail right through the center.\n\nIf you're looking at Brookfield CT this winter, here's the baseline layout. You have Candlewood Lake on the western boundary and Lake Lillinonah on the eastern side. The Still River Greenway cuts right down the middle, giving you a clean, paved path from the Town Center district to the municipal campus.\n\nRoute 7 runs north-south as an expressway, feeding directly into Danbury and I-84 without stopping at local traffic lights.\n\nComment MOVE and I'll send you every home for sale in Brookfield right now.\n\n#brookfieldct #brookfieldctrealestate #fairfieldcountyct #greaterdanbury\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity",
+    "short": "A quick starter pack for Brookfield CT, from Candlewood Lake to Route 7. Comment MOVE and I'll send you all active listings here right now.\nVylla Home | (475) 400-0661",
+    "gmb": "Brookfield sits between two major lakes with a paved two-mile trail right through the center.\n\nIf you're looking at Brookfield CT this winter, here's the baseline layout. You have Candlewood Lake on the western boundary and Lake Lillinonah on the eastern side. The Still River Greenway cuts right down the middle, giving you a clean, paved path from the Town Center district to the municipal campus.\n\nRoute 7 runs north-south as an expressway, feeding directly into Danbury and I-84 without stopping at local traffic lights.\n\nComment MOVE and I'll send you every home for sale in Brookfield right now.\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity"
+  },
+  "id": "2026-12-18",
+  "theme": "town_spotlight",
+  "town": "Brookfield",
+  "source_id": null,
+  "problems": [],
+  "status": "pending",
+  "format": "carousel",
+  "slide_files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ]
+}
