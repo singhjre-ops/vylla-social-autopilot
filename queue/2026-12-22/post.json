@@ -1,0 +1,92 @@
+{
+  "headline": "The Danbury starter pack.",
+  "headline2": "Six landmarks to know.",
+  "big": "",
+  "subhead": "A quick introduction to parks, trails, and transit hubs across the city. Swipe.",
+  "slides": [
+    {
+      "title": "Candlewood Lake",
+      "big": "01",
+      "text": "Danbury Town Park provides public boat launches, picnic areas, and shoreline access along Connecticut's largest lake."
+    },
+    {
+      "title": "Tarrywile Park",
+      "big": "02",
+      "text": "Spanning over seven hundred acres, this municipal park features historic mansion grounds, open fields, and twenty-one miles of hiking trails."
+    },
+    {
+      "title": "Danbury Railway Museum",
+      "big": "03",
+      "text": "Located downtown at the historic 1903 station, the yard preserves vintage train equipment right beside the active commuter line."
+    },
+    {
+      "title": "Richter Park",
+      "big": "04",
+      "text": "Known for an eighteen-hole municipal golf course, the surrounding grounds also offer walking paths and tennis courts year-round."
+    },
+    {
+      "title": "Transit Corridors",
+      "big": "05",
+      "text": "Interstate 84 crosses the city east to west, connecting directly to Route 7 and the downtown Metro-North rail spur."
+    },
+    {
+      "title": "Ives Concert Park",
+      "big": "06",
+      "text": "Located on Western Connecticut State University's Westside campus, this outdoor amphitheater hosts seasonal events, concerts, and community fairs."
+    }
+  ],
+  "recap_title": "Danbury on one slide",
+  "recap": [
+    [
+      "01",
+      "Candlewood Lake Town Park access"
+    ],
+    [
+      "02",
+      "Tarrywile Park hiking trails"
+    ],
+    [
+      "03",
+      "Downtown rail museum and station"
+    ],
+    [
+      "04",
+      "Richter Park municipal grounds"
+    ],
+    [
+      "05",
+      "Interstate 84 and Route 7"
+    ],
+    [
+      "06",
+      "Ives Concert Park outdoor venue"
+    ]
+  ],
+  "cta_title": "Thinking of moving here?",
+  "cta_text": "Comment MOVE and I will send you a list of homes for sale in Danbury right now.",
+  "caption": "Danbury has over seven hundred acres of municipal trails at Tarrywile alone.\n\nIf you are looking at Danbury CT, start with the core spots. You have public water access at Candlewood Lake, miles of paths through Tarrywile Park, and Richter Park on the west side.\n\nGetting around is straightforward. Interstate 84 runs straight through town, linking directly with Route 7. The downtown Metro-North branch gives you rail access to south Fairfield County and New York.\n\nIt is December, which means quiet trails and winter lights downtown.\n\nComment MOVE, and I will message you a current list of homes for sale across Danbury right now.",
+  "short_caption": "A quick look at Danbury, CT: Candlewood Lake, Tarrywile Park, Richter Park, and transit links. Comment MOVE for current homes for sale.",
+  "hashtags": [
+    "danburyct",
+    "danburyctrealestate",
+    "candlewoodlake",
+    "fairfieldcountyct"
+  ],
+  "alt": "Text graphic titled The Danbury starter pack, six landmarks to know.",
+  "cta_keyword": "MOVE",
+  "captions": {
+    "long": "Danbury has over seven hundred acres of municipal trails at Tarrywile alone.\n\nIf you are looking at Danbury CT, start with the core spots. You have public water access at Candlewood Lake, miles of paths through Tarrywile Park, and Richter Park on the west side.\n\nGetting around is straightforward. Interstate 84 runs straight through town, linking directly with Route 7. The downtown Metro-North branch gives you rail access to south Fairfield County and New York.\n\nIt is December, which means quiet trails and winter lights downtown.\n\nComment MOVE, and I will message you a current list of homes for sale across Danbury right now.\n\n#danburyct #danburyctrealestate #candlewoodlake #fairfieldcountyct\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity",
+    "short": "A quick look at Danbury, CT: Candlewood Lake, Tarrywile Park, Richter Park, and transit links. Comment MOVE for current homes for sale.\nVylla Home | (475) 400-0661",
+    "gmb": "Danbury has over seven hundred acres of municipal trails at Tarrywile alone.\n\nIf you are looking at Danbury CT, start with the core spots. You have public water access at Candlewood Lake, miles of paths through Tarrywile Park, and Richter Park on the west side.\n\nGetting around is straightforward. Interstate 84 runs straight through town, linking directly with Route 7. The downtown Metro-North branch gives you rail access to south Fairfield County and New York.\n\nIt is December, which means quiet trails and winter lights downtown.\n\nComment MOVE, and I will message you a current list of homes for sale across Danbury right now.\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity"
+  },
+  "id": "2026-12-22",
+  "theme": "town_spotlight",
+  "town": "Danbury",
+  "source_id": null,
+  "problems": [],
+  "status": "pending",
+  "format": "carousel",
+  "slide_files": [
+    "slide-01.jpg"
+  ]
+}

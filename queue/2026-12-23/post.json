@@ -1,0 +1,100 @@
+{
+  "headline": "Sale price versus asking.",
+  "headline2": "Where buyers paid over.",
+  "big": "104.2%",
+  "subhead": "Comparing sale price to asking price across Greater Danbury towns. Swipe.",
+  "slides": [
+    {
+      "title": "01 Wilton",
+      "big": "104.2%",
+      "text": "Homes sold for 104.2% of asking price on average, with a typical sale price of $1,099,436."
+    },
+    {
+      "title": "02 Ridgefield",
+      "big": "103.3%",
+      "text": "Homes sold for 103.3% of asking price on average, taking 38 days to sell."
+    },
+    {
+      "title": "03 Danbury",
+      "big": "102.0%",
+      "text": "Homes sold for 102.0% of asking price on average, with 105 homes sold in the last month."
+    },
+    {
+      "title": "04 Brookfield",
+      "big": "100.8%",
+      "text": "Homes sold for 100.8% of asking price on average, with a typical sale price of $629,677."
+    },
+    {
+      "title": "05 Bethel",
+      "big": "100.4%",
+      "text": "Homes sold for 100.4% of asking price on average, taking 52 days to sell."
+    },
+    {
+      "title": "06 Sandy Hook",
+      "big": "100.1%",
+      "text": "Homes sold for 100.1% of asking price on average, with 32 homes sold in the last month."
+    }
+  ],
+  "recap_title": "Percent of asking price",
+  "recap": [
+    [
+      "Wilton",
+      "104.2% of asking price"
+    ],
+    [
+      "Ridgefield",
+      "103.3% of asking price"
+    ],
+    [
+      "Danbury",
+      "102.0% of asking price"
+    ],
+    [
+      "Brookfield",
+      "100.8% of asking price"
+    ],
+    [
+      "Bethel",
+      "100.4% of asking price"
+    ],
+    [
+      "Sandy Hook",
+      "100.1% of asking price"
+    ]
+  ],
+  "cta_title": "Check your local market",
+  "cta_text": "I'll send you recent sales numbers for your street. Just comment below.",
+  "caption": "In Wilton and Ridgefield, buyers paid well over asking price this fall.\n\nHere is what the three months ending October 2026 show across Greater Danbury. Wilton led the area, with homes selling for 104.2% of asking price on average. Ridgefield followed at 103.3%, and Danbury came in at 102.0%.\n\nEven in Brookfield, Bethel, and Sandy Hook, final sale prices averaged slightly above the asking price. Days to sell ranged from 31 days in Wilton to 64 days in Sandy Hook.\n\nEvery town moves differently, right down to the street. If you live in Danbury CT or a neighboring town, I can pull recent sales numbers for your street.\n\nComment VALUE and I'll send them over.",
+  "short_caption": "Recent Redfin data shows Wilton buyers paid 104.2% of asking price, while Ridgefield hit 103.3%. Comment VALUE and I'll send recent sales numbers for your street.",
+  "hashtags": [
+    "danburyct",
+    "wiltonct",
+    "ridgefieldct",
+    "fairfieldcountyct"
+  ],
+  "alt": "A market breakdown showing the percent of asking price paid across Greater Danbury towns.",
+  "cta_keyword": "VALUE",
+  "captions": {
+    "long": "In Wilton and Ridgefield, buyers paid well over asking price this fall.\n\nHere is what the three months ending October 2026 show across Greater Danbury. Wilton led the area, with homes selling for 104.2% of asking price on average. Ridgefield followed at 103.3%, and Danbury came in at 102.0%.\n\nEven in Brookfield, Bethel, and Sandy Hook, final sale prices averaged slightly above the asking price. Days to sell ranged from 31 days in Wilton to 64 days in Sandy Hook.\n\nEvery town moves differently, right down to the street. If you live in Danbury CT or a neighboring town, I can pull recent sales numbers for your street.\n\nComment VALUE and I'll send them over.\n\n#danburyct #wiltonct #ridgefieldct #fairfieldcountyct\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity",
+    "short": "Recent Redfin data shows Wilton buyers paid 104.2% of asking price, while Ridgefield hit 103.3%. Comment VALUE and I'll send recent sales numbers for your street.\nVylla Home | (475) 400-0661",
+    "gmb": "In Wilton and Ridgefield, buyers paid well over asking price this fall.\n\nHere is what the three months ending October 2026 show across Greater Danbury. Wilton led the area, with homes selling for 104.2% of asking price on average. Ridgefield followed at 103.3%, and Danbury came in at 102.0%.\n\nEven in Brookfield, Bethel, and Sandy Hook, final sale prices averaged slightly above the asking price. Days to sell ranged from 31 days in Wilton to 64 days in Sandy Hook.\n\nEvery town moves differently, right down to the street. If you live in Danbury CT or a neighboring town, I can pull recent sales numbers for your street.\n\nComment VALUE and I'll send them over.\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity"
+  },
+  "id": "2026-12-23",
+  "theme": "market_compare",
+  "town": "Greater Danbury",
+  "source_id": "compare-2026-10",
+  "problems": [],
+  "status": "pending",
+  "format": "carousel",
+  "slide_files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ]
+}

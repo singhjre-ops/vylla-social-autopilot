@@ -1,0 +1,100 @@
+{
+  "headline": "The Bethel starter pack.",
+  "headline2": "Six places to know.",
+  "big": "",
+  "subhead": "A clear look at core landmarks, transit, and parks across town. Swipe.",
+  "slides": [
+    {
+      "title": "Historic Greenwood Avenue",
+      "big": "01",
+      "text": "The walkable town center features brick sidewalks, municipal offices, the public library, and decades of preserved storefront architecture."
+    },
+    {
+      "title": "Bethel Train Station",
+      "big": "02",
+      "text": "Located off Durant Avenue, this Metro-North station sits on the Danbury Branch, offering scheduled rail service to South Norwalk and Manhattan."
+    },
+    {
+      "title": "Huntington State Park",
+      "big": "03",
+      "text": "Spanning Bethel, Redding, and Newtown, this state park offers miles of unpaved multi-use trails, ponds, and dense woodlands open year-round."
+    },
+    {
+      "title": "P.T. Barnum Square",
+      "big": "04",
+      "text": "Marked by a bronze statue honoring the Bethel-born showman, this historic intersection anchors the eastern end of the commercial district."
+    },
+    {
+      "title": "Meckauer Park",
+      "big": "05",
+      "text": "A core town park on Shelter Rock Road with a paved walking loop around the pond, sports fields, and open recreation grounds."
+    },
+    {
+      "title": "Annual Winter Lighting",
+      "big": "06",
+      "text": "Every December, the town gathers along Greenwood Avenue for the seasonal tree lighting, horse-drawn carriage rides, and holiday open houses."
+    }
+  ],
+  "recap_title": "Bethel at a glance.",
+  "recap": [
+    [
+      "01",
+      "Historic downtown Greenwood Avenue"
+    ],
+    [
+      "02",
+      "Metro-North rail station"
+    ],
+    [
+      "03",
+      "Huntington State Park trails"
+    ],
+    [
+      "04",
+      "P.T. Barnum Square"
+    ],
+    [
+      "05",
+      "Meckauer Park pond loop"
+    ],
+    [
+      "06",
+      "December town tree lighting"
+    ]
+  ],
+  "cta_title": "Thinking about Bethel?",
+  "cta_text": "I will send you a list of homes for sale right now in Bethel. Just reach out.",
+  "caption": "If you are looking at Bethel CT this winter, start with Greenwood Avenue and the Metro-North station down the road.\n\nBethel packs a lot of utility into its central grid. You have direct commuter rail access, local municipal parks like Meckauer, and state park acreage nearby at Huntington. Downtown stays active in December with the annual tree lighting right by P.T. Barnum Square. It is straightforward, walkable, and easy to get your bearings.\n\nIf you want to see what is on the market here, comment MOVE and I will send you the current list of homes for sale right now.",
+  "short_caption": "Getting to know Bethel CT? From Greenwood Ave to the train station and state parks, here is the quick breakdown. Comment MOVE for current homes for sale.",
+  "hashtags": [
+    "bethelct",
+    "bethelconnecticut",
+    "fairfieldcountyct",
+    "greaterdanbury"
+  ],
+  "alt": "Text graphic titled The Bethel starter pack: Six places to know, covering local landmarks and parks in Bethel, Connecticut.",
+  "cta_keyword": "MOVE",
+  "captions": {
+    "long": "If you are looking at Bethel CT this winter, start with Greenwood Avenue and the Metro-North station down the road.\n\nBethel packs a lot of utility into its central grid. You have direct commuter rail access, local municipal parks like Meckauer, and state park acreage nearby at Huntington. Downtown stays active in December with the annual tree lighting right by P.T. Barnum Square. It is straightforward, walkable, and easy to get your bearings.\n\nIf you want to see what is on the market here, comment MOVE and I will send you the current list of homes for sale right now.\n\n#bethelct #bethelconnecticut #fairfieldcountyct #greaterdanbury\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity",
+    "short": "Getting to know Bethel CT? From Greenwood Ave to the train station and state parks, here is the quick breakdown. Comment MOVE for current homes for sale.\nVylla Home | (475) 400-0661",
+    "gmb": "If you are looking at Bethel CT this winter, start with Greenwood Avenue and the Metro-North station down the road.\n\nBethel packs a lot of utility into its central grid. You have direct commuter rail access, local municipal parks like Meckauer, and state park acreage nearby at Huntington. Downtown stays active in December with the annual tree lighting right by P.T. Barnum Square. It is straightforward, walkable, and easy to get your bearings.\n\nIf you want to see what is on the market here, comment MOVE and I will send you the current list of homes for sale right now.\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity"
+  },
+  "id": "2026-12-25",
+  "theme": "town_spotlight",
+  "town": "Bethel",
+  "source_id": null,
+  "problems": [],
+  "status": "pending",
+  "format": "carousel",
+  "slide_files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ]
+}
