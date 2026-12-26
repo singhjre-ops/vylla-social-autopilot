@@ -1,0 +1,90 @@
+{
+  "headline": "New Milford starter pack.",
+  "headline2": "Five local landmarks.",
+  "big": "",
+  "subhead": "Key places and connections that define this Litchfield County town. Swipe.",
+  "slides": [
+    {
+      "title": "The Village Green",
+      "big": "01",
+      "text": "One of the longest town greens in Connecticut, surrounded by local shops, historic buildings, and year-round community gatherings."
+    },
+    {
+      "title": "Candlewood Lake access",
+      "big": "02",
+      "text": "Lynn Deming Park provides boat launches, beach access, and picnic areas right on Connecticut's largest lake."
+    },
+    {
+      "title": "Lovers Leap State Park",
+      "big": "03",
+      "text": "160 acres of trails, scenic rock formations, and an iconic 1895 wrought-iron truss bridge crossing the Housatonic River."
+    },
+    {
+      "title": "Elephant's Trunk Market",
+      "big": "04",
+      "text": "A New Milford tradition since 1976, operating seasonally on Route 7 as one of the largest flea markets in New England."
+    },
+    {
+      "title": "Route 7 corridor",
+      "big": "05",
+      "text": "The main commercial artery offering direct driving access south toward Danbury, Interstate 84, and regional rail connections."
+    }
+  ],
+  "recap_title": "New Milford at a glance",
+  "recap": [
+    [
+      "01",
+      "The Village Green center"
+    ],
+    [
+      "02",
+      "Candlewood Lake at Lynn Deming"
+    ],
+    [
+      "03",
+      "Lovers Leap State Park"
+    ],
+    [
+      "04",
+      "Elephant's Trunk on Route 7"
+    ],
+    [
+      "05",
+      "Route 7 commute south"
+    ]
+  ],
+  "cta_title": "Looking in New Milford?",
+  "cta_text": "Comment MOVE and I will personally send you all homes for sale in New Milford right now.",
+  "caption": "New Milford combines historic green space with direct access to Candlewood Lake and Route 7.\n\nIt is January, which is a quiet time to get familiar with the area before spring activity picks up. From Lovers Leap State Park to Lynn Deming Park, the town offers substantial parkland and water access. Drive down Route 7 and you have a straight shot into Danbury and Interstate 84.\n\nIf you are evaluating options in New Milford CT, I can help you look at real data. Comment MOVE and I will send you a list of every home for sale in New Milford right now.",
+  "short_caption": "Five key places that define New Milford, CT. Comment MOVE and I'll send you every home currently for sale.",
+  "hashtags": [
+    "NewMilfordCT",
+    "LitchfieldCounty",
+    "CTRealEstate",
+    "DanburyCT"
+  ],
+  "alt": "Graphic text reading New Milford starter pack: Five local landmarks.",
+  "cta_keyword": "MOVE",
+  "captions": {
+    "long": "New Milford combines historic green space with direct access to Candlewood Lake and Route 7.\n\nIt is January, which is a quiet time to get familiar with the area before spring activity picks up. From Lovers Leap State Park to Lynn Deming Park, the town offers substantial parkland and water access. Drive down Route 7 and you have a straight shot into Danbury and Interstate 84.\n\nIf you are evaluating options in New Milford CT, I can help you look at real data. Comment MOVE and I will send you a list of every home for sale in New Milford right now.\n\n#NewMilfordCT #LitchfieldCounty #CTRealEstate #DanburyCT\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity",
+    "short": "Five key places that define New Milford, CT. Comment MOVE and I'll send you every home currently for sale.\nVylla Home | (475) 400-0661",
+    "gmb": "New Milford combines historic green space with direct access to Candlewood Lake and Route 7.\n\nIt is January, which is a quiet time to get familiar with the area before spring activity picks up. From Lovers Leap State Park to Lynn Deming Park, the town offers substantial parkland and water access. Drive down Route 7 and you have a straight shot into Danbury and Interstate 84.\n\nIf you are evaluating options in New Milford CT, I can help you look at real data. Comment MOVE and I will send you a list of every home for sale in New Milford right now.\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity"
+  },
+  "id": "2027-01-01",
+  "theme": "town_spotlight",
+  "town": "New Milford",
+  "source_id": null,
+  "problems": [],
+  "status": "pending",
+  "format": "carousel",
+  "slide_files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ]
+}

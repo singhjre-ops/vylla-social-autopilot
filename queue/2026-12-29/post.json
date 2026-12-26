@@ -1,0 +1,92 @@
+{
+  "headline": "Wilton starter pack.",
+  "headline2": "Six places to know.",
+  "big": "",
+  "subhead": "Key landmarks, trails, and transit in town this winter. Swipe.",
+  "slides": [
+    {
+      "title": "Weir Farm National Historical Park",
+      "big": "01",
+      "text": "The only National Park Service site in Connecticut dedicated to American painting, featuring preserved studios, stone walls, and winter walking grounds."
+    },
+    {
+      "title": "Ambler Farm",
+      "big": "02",
+      "text": "A preserved 200-year-old farm property hosting agricultural education programs, community garden plots, and an annual December holiday greens sale."
+    },
+    {
+      "title": "Norwalk River Valley Trail",
+      "big": "03",
+      "text": "Multi-use crushed-stone trails running along the river corridor, linking open space parcels for walking, running, and cross-country skiing in snow."
+    },
+    {
+      "title": "Wilton Town Green",
+      "big": "04",
+      "text": "The center of pedestrian activity along Old Ridgefield Road, with direct access to local services, the library, and community events."
+    },
+    {
+      "title": "Cannondale Historic District",
+      "big": "05",
+      "text": "A nineteenth-century rail stop village surrounding Cannondale station, featuring preserved historic architecture and long-running local small businesses."
+    },
+    {
+      "title": "Route 7 and Metro-North",
+      "big": "06",
+      "text": "Two rail stations on the Danbury Branch plus Route 7 provide direct transportation links south to Norwalk and north to Danbury."
+    }
+  ],
+  "recap_title": "Wilton at a glance",
+  "recap": [
+    [
+      "01",
+      "Weir Farm historic grounds"
+    ],
+    [
+      "02",
+      "Ambler Farm open space"
+    ],
+    [
+      "03",
+      "Norwalk River Valley Trail"
+    ],
+    [
+      "04",
+      "Town Green and center"
+    ],
+    [
+      "05",
+      "Historic Cannondale village"
+    ],
+    [
+      "06",
+      "Branch rail and Route 7"
+    ]
+  ],
+  "cta_title": "Looking at Wilton?",
+  "cta_text": "Comment MOVE and I will send you current homes for sale right now in Wilton.",
+  "caption": "Route 7 runs straight through Wilton, but most of the town's character sits just off the main road.\n\nBetween the Danbury Branch rail line, Weir Farm, and Ambler Farm's December events, Wilton CT has clear geographic anchors. The Norwalk River Valley Trail provides continuous off-road trail connections, and you have two distinct train stops right in town.\n\nIf you are planning a move or just tracking inventory this winter, comment MOVE below. I will send you a list of homes for sale right now in Wilton.",
+  "short_caption": "A quick starter pack for Wilton, CT: rail access, historic parks, Ambler Farm, and walking trails. Comment MOVE for current homes for sale.",
+  "hashtags": [
+    "wiltonct",
+    "fairfieldcountyct",
+    "wiltonrealestate",
+    "connecticutliving"
+  ],
+  "alt": "Graphic cover introducing the Wilton starter pack with six notable places to know.",
+  "cta_keyword": "MOVE",
+  "captions": {
+    "long": "Route 7 runs straight through Wilton, but most of the town's character sits just off the main road.\n\nBetween the Danbury Branch rail line, Weir Farm, and Ambler Farm's December events, Wilton CT has clear geographic anchors. The Norwalk River Valley Trail provides continuous off-road trail connections, and you have two distinct train stops right in town.\n\nIf you are planning a move or just tracking inventory this winter, comment MOVE below. I will send you a list of homes for sale right now in Wilton.\n\n#wiltonct #fairfieldcountyct #wiltonrealestate #connecticutliving\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity",
+    "short": "A quick starter pack for Wilton, CT: rail access, historic parks, Ambler Farm, and walking trails. Comment MOVE for current homes for sale.\nVylla Home | (475) 400-0661",
+    "gmb": "Route 7 runs straight through Wilton, but most of the town's character sits just off the main road.\n\nBetween the Danbury Branch rail line, Weir Farm, and Ambler Farm's December events, Wilton CT has clear geographic anchors. The Norwalk River Valley Trail provides continuous off-road trail connections, and you have two distinct train stops right in town.\n\nIf you are planning a move or just tracking inventory this winter, comment MOVE below. I will send you a list of homes for sale right now in Wilton.\n\nJaskaran Singh, REALTOR\u00ae | Brokered by Vylla Home | CT Lic# RES.0820095 | Call/Text (475) 400-0661 | jaskaranrealtor.com | English \u00b7 Hindi \u00b7 Punjabi \u00b7 Urdu | Equal Housing Opportunity"
+  },
+  "id": "2026-12-29",
+  "theme": "town_spotlight",
+  "town": "Wilton",
+  "source_id": null,
+  "problems": [],
+  "status": "pending",
+  "format": "carousel",
+  "slide_files": [
+    "slide-01.jpg"
+  ]
+}
